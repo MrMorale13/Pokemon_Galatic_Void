@@ -6685,7 +6685,7 @@ ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [CERULEDGE]
-BackSprite = 0,9
+BackSprite = 0,57
 FrontSprite = 0,12
 ShadowX = 0
 ShadowSize = 2
@@ -6957,5 +6957,11 @@ ShadowSize = 2
 [TYRANITAR,2]
 BackSprite = 0,13
 FrontSprite = 9,7
+ShadowX = 0
+ShadowSize = 3
+#-------------------------------
+[GOLURK,10]
+BackSprite = 0,47
+FrontSprite = 0,12
 ShadowX = 0
 ShadowSize = 3

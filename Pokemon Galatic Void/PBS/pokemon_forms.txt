@@ -2429,6 +2429,10 @@ Types = PSYCHIC,GALAXY
 FormName = Galaxy Corruption
 Types = DRAGON,GALAXY
 #-------------------------------
+[HYDREIGON,10]
+FormName = Void Corruption
+Types = DARK,VOID
+#-------------------------------
 [HYDREIGON,11]
 FormName = Galaxy Corruption
 Types = DARK,GALAXY
