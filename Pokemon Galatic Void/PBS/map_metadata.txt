@@ -225,6 +225,10 @@ BicycleAlways = true
 MapPosition = 0,11,7
 MapSize = 1,111
 #-------------------------------
+[042]   # Crescent Hill Gym
+Name = Crescent Hill Gym
+BattleBack = indoor3
+#-------------------------------
 [044]   # Route 6
 Name = Route 6
 Outdoor = true
@@ -424,6 +428,18 @@ Outdoor = true
 ShowArea = true
 BattleBack = city
 #-------------------------------
+[077]   # Azure Bay gym floor 1
+Name = Azure Bay gym floor 1
+BattleBack = indoor2
+#-------------------------------
+[078]   # Azure Bay gym floor 2
+Name = Azure Bay gym floor 2
+BattleBack = indoor2
+#-------------------------------
+[079]   # Azure Bay gym Battle
+Name = Azure Bay gym Battle
+BattleBack = indoor2
+#-------------------------------
 [080]   # V&G Route 05
 Name = Route 3
 Outdoor = true
@@ -473,11 +489,19 @@ Name = Haunted Gym Battle
 DarkMap = true
 BattleBack = elite4
 #-------------------------------
+[087]   # Anthony Gym room
+Name = Anthony Gym room
+BattleBack = elite4
+#-------------------------------
 [092]   # cave on Route 5
 Name = Starfall Cavern 1f
 DarkMap = true
 BattleBack = cave1
 Environment = Cave
+#-------------------------------
+[094]   # Routes Folder
+Name = Routes Folder
+BattleBack = field
 #-------------------------------
 [097]   # Cave R5_bottom
 Name = Starfallen Cavern bf
@@ -529,6 +553,14 @@ ShowArea = true
 BattleBack = forest
 Environment = Forest
 #-------------------------------
+[112]   # Battle Tower Lobby
+Name = Battle Tower Lobby
+BattleBack = champion2
+#-------------------------------
+[113]   # Stadium Cup 1f
+Name = Stadium Cup 1f
+BattleBack = champion2
+#-------------------------------
 [115]   # V&G Route 06
 Name = V&G Route 4
 Outdoor = true
@@ -540,8 +572,8 @@ Environment = Forest
 Name = Route 5
 Outdoor = true
 Weather = Sandstorm,25
-Environment = Rock
 BattleBack = rocky
+Environment = Rock
 #-------------------------------
 [123]   # Red House
 Name = Red House
@@ -555,7 +587,12 @@ BattleBack = indoor1
 Name = Green House
 BattleBack = indoor1
 #-------------------------------
+[138]   # Gym 4
+Name = Gym 4
+BattleBack = indoor3
+#-------------------------------
 [142]   # V&G Route 17
+Name = V&G Route 17
 Outdoor = true
 BattleBack = forest
 Environment = Forest
@@ -566,11 +603,13 @@ Outdoor = true
 BattleBack = city
 #-------------------------------
 [144]   # V&G Route 02
+Name = V&G Route 02
 Outdoor = true
 BattleBack = forest
 Environment = Forest
 #-------------------------------
 [145]   # V&G Route 04
+Name = V&G Route 04
 Outdoor = true
 BattleBack = field
 Environment = Grass
@@ -580,77 +619,43 @@ Name = V&G Route 04 Extension
 Outdoor = true
 BattleBack = field
 Environment = Grass
-
 #-------------------------------
 [147]   # LeftCaveR5
+Name = LeftCaveR5
 BattleBack = cave1
 Environment = Cave
-
 #-------------------------------
 [149]   # RightCaveR5
+Name = RightCaveR5
 BattleBack = cave2
 Environment = Cave
-
-#-------------------------------
-[42]   # Crescent Hill Gym
-BattleBack = indoor3
-
-#-------------------------------
-[77]   # Azure Bay gym floor 1
-BattleBack = indoor2
-
-#-------------------------------
-[78]   # Azure Bay gym floor 2
-BattleBack = indoor2
-
-#-------------------------------
-[79]   # Azure Bay gym Battle
-BattleBack = indoor2
-
-#-------------------------------
-[87]   # Anthony Gym room
-BattleBack = elite4
-
-#-------------------------------
-[94]   # Routes Folder
-BattleBack = field
-
-#-------------------------------
-[112]   # Battle Tower Lobby
-BattleBack = champion2
-
-#-------------------------------
-[113]   # Stadium Cup 1f
-BattleBack = champion2
-
-#-------------------------------
-[138]   # Gym 4
-BattleBack = indoor3
-
 #-------------------------------
 [150]   # Dunip Dessert
+Name = Dunip Dessert
+Outdoor = true
 BattleBack = rocky
 Environment = Sand
-Outdoor = true
-
 #-------------------------------
 [152]   # Void Ruins
+Name = Void Ruins
+Outdoor = true
 BattleBack = rocky
 Environment = Rock
-Outdoor = true
-
 #-------------------------------
 [153]   # V&G Route 09
+Name = V&G Route 09
+Outdoor = true
 BattleBack = rocky
 Environment = Sand
-Outdoor = true
-
 #-------------------------------
 [154]   # LeftExt
+Name = LeftExt
+Outdoor = true
 BattleBack = rocky
 Environment = Sand
-Outdoor = true
-
+#-------------------------------
+[156]   # Mud Town
 #-------------------------------
 [378]   # Gym Leader Rematch Arena
+Name = Gym Leader Rematch Arena
 BattleBack = champion2
