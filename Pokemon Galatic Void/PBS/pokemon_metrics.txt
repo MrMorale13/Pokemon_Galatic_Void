@@ -6812,45 +6812,45 @@ ShadowSize = 2
 #-------------------------------
 [CONARCH]
 BackSprite = 0,19
-FrontSprite = 0,7
-ShadowX = 0
+FrontSprite = 0,8
+ShadowX = 2
 ShadowSize = 3
 #-------------------------------
 [CONBASTION]
-BackSprite = 0,-8
-FrontSprite = 0,0
-ShadowX = 0
-ShadowSize = 2
+BackSprite = 0,-10
+FrontSprite = 0,2
+ShadowX = 3
+ShadowSize = 3
 #-------------------------------
 [CONCLERIC]
-BackSprite = 0,-8
-FrontSprite = 0,0
-ShadowX = 0
+BackSprite = 0,-10
+FrontSprite = 0,2
+ShadowX = -3
 ShadowSize = 2
 #-------------------------------
 [CONKREEP]
 BackSprite = 0,8
-FrontSprite = -3,10
-ShadowX = 0
-ShadowSize = 2
+FrontSprite = 0,7
+ShadowX = -1
+ShadowSize = 1
 #-------------------------------
 [CONQUESS]
 BackSprite = 0,7
-FrontSprite = -2,10
+FrontSprite = 0,8
 ShadowX = 0
-ShadowSize = 2
+ShadowSize = 1
 #-------------------------------
 [CONSTELLARA]
 BackSprite = 0,12
-FrontSprite = 0,14
-ShadowX = 0
+FrontSprite = 0,10
+ShadowX = -1
 ShadowSize = 2
 #-------------------------------
 [CONVALIER]
 BackSprite = 0,22
-FrontSprite = 7,15
-ShadowX = 0
-ShadowSize = 3
+FrontSprite = 0,14
+ShadowX = -2
+ShadowSize = 2
 #-------------------------------
 [ZAMBOOSE]
 BackSprite = 0,13
@@ -6925,10 +6925,10 @@ ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [COMETIP]
-BackSprite = 0,0
-FrontSprite = 0,0
-ShadowX = 0
-ShadowSize = 2
+BackSprite = 0,20
+FrontSprite = 0,21
+ShadowX = -3
+ShadowSize = 1
 #-------------------------------
 [COSMOLE]
 BackSprite = 0,43
