@@ -6817,13 +6817,13 @@ ShadowX = 0
 ShadowSize = 3
 #-------------------------------
 [CONBASTION]
-BackSprite = 0,0
+BackSprite = 0,-8
 FrontSprite = 0,0
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [CONCLERIC]
-BackSprite = 0,0
+BackSprite = 0,-8
 FrontSprite = 0,0
 ShadowX = 0
 ShadowSize = 2
@@ -6877,7 +6877,7 @@ ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [RIFTALON]
-BackSprite = 0,0
+BackSprite = 0,-8
 FrontSprite = 0,0
 ShadowX = 0
 ShadowSize = 2
@@ -6907,8 +6907,8 @@ ShadowX = 0
 ShadowSize = 2
 #-------------------------------
 [ABYSSURSA]
-BackSprite = 0,0
-FrontSprite = 0,0
+BackSprite = 0,-8
+FrontSprite = 0,21
 ShadowX = 0
 ShadowSize = 2
 #-------------------------------
