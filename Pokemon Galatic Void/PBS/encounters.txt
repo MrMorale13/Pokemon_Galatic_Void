@@ -3,24 +3,18 @@
 #-------------------------------
 [032] # V&G Route 1
 Land,10
-    20,PETIDAW,3,5
-    18,SENTRET,3,5
-    17,SPROUTSY,3,5
-    15,CATERPIE,3,4
-    10,BUNEARY,3,5
-    8,PIKACHU,4,5
-    7,RALTS,4,5
-    5,ODDISH,3,5
+    25,PETIDAW,3,5
+    25,SPROUTSY,3,5
+    20,CATERPIE,3,4
+    10,PIKACHU,4,5
+    20,ODDISH,3,5
 
 LandNight,10
-    20,HOOTHOOT,3,5
-    20,SPINARAK,3,5
-    15,SENTRET,3,5
-    12,BUNEARY,3,5
-    10,ODDISH,3,5
-    8,PETIDAW,3,5
-    8,PIKACHU,4,5
-    7,RALTS,4,5
+    25,HOOTHOOT,3,5
+    25,SPINARAK,3,5
+    25,ODDISH,3,5
+    10,PETIDAW,3,5
+    15,PIKACHU,4,5
 
 Water,2
     60,MAGIKARP,3,5
@@ -314,13 +308,13 @@ OldRod,2
     15,CORPHISH,28,32
 #-------------------------------
 [142] # Route 17
-Land,21
-    25,PETIDAW,4,7
-    22,SENTRET,4,7
-    18,SPROUTSY,4,7
-    15,CATERPIE,5,7
-    12,BUNEARY,5,7
-    8,RALTS,5,7
+Land,15
+    30,PETIDAW,4,7
+    30,SENTRET,4,7
+    20,BUNEARY,5,7
+    10,RALTS,5,7
+    10,PIKACHU,5,7
+
 LandNight,21
     25,HOOTHOOT,4,7
     22,SENTRET,4,7
@@ -328,6 +322,7 @@ LandNight,21
     15,SPINARAK,5,7
     12,RALTS,5,7
     8,PETIDAW,5,7
+
 Water,2
     50,WOOPER,4,7
     30,MAGIKARP,4,7
