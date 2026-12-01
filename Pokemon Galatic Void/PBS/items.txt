@@ -6692,6 +6692,14 @@ Flags = Fling_80
 Description = A radiant core that allows Garchomp to enter Galaxy Corruption.
 
 #-------------------------------
+[HYDREIGONVOIDCORE]
+Name = Hydreigon Voidcore
+NamePlural = Hydreigon Voidcores
+Pocket = 1
+Price = 0
+Flags = Fling_80
+Description = A dark core that allows Hydreigon to enter Void Corruption.
+#-------------------------------
 [HYDREIGONSTARCORE]
 Name = Hydreigon Starcore
 NamePlural = Hydreigon Starcores
